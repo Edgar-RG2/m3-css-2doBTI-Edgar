@@ -6,6 +6,110 @@
             background-color: black;
             color: darkred;
         }
+
         p{
             font-size: 36px;
+            /* Alineacion de textos */
+        }#articulo1{
+            text-align: center;
+            /* puede tener los siguientes valores auto, left, right, center justify Tambien existen otros atributos para alinear 
+            - text-align 
+            - text-align-last 
+            - vertical-align 
+            - direction 
+            - unicode-bidi*/
+        }
+
+        /* Decoraciones de texto */
+        #articulo1Titulo{
+            /*
+            -text-decoration-line
+            -text-decoration-color
+            -text-decoration-style
+            -text-decoration-thickness 
+            */
+            text-decoration-line: line-through;
+            /* solid, double, dotted dashed wavy */
+            /*  */
+            text-decoration-color: darkcyan;
+            text-decoration-style: solid;
+            text-decoration-thickness: 5px;
+        }
+
+        #articulo1Detalle{
+            text-decoration: underline wavy rgb(180, 64, 64) 10%;
+            /* font-style: oblique; */
+            font-weight: lighter;
+        }
+
+        /* Transformacion de texto */
+        #articulo2Detalle{
+            text-transform: uppercase;
+            /* none, lowecase, uppercase, capitalize */
+            /* font-style: italic; */
+            font-weight: bold;
+        }
+
+        /* Espaciado de textos */
+        #articulo3Detalle{
+            text-indent: 50px;
+            letter-spacing: 20px;
+            line-height: 2.0;
+            /* white-space: pre-line; */
+            font-weight: 800; /* 400 es el normal y 900 es el bold */
+        }
+
+        /* Sombras en los textos */
+        #articulo2Titulo{
+            color: white;
+            text-shadow: 3px 3px 5px rebeccapurple;
+            letter-spacing: 10px;
+            /* Fuentes en css */
+            font-family: 'Times New Roman', Times, serif;
+            /*
+            font-size (xx-small. x-small, small, medium, large, x-large, xx-large)
+            Tambien se puede especificar los tamaños en:
+             px, em, rem, %, vw, smaller and larger;
+            */
+            font-size: 4em; /* 1em = 16px & 1rem = 16px */
+        }
+
+        #articulosSeccion{
+            border: solid 1px black;
+            padding: 10px;
+            background-color: grey;
+        }
+
+        /*#articulo1, #articulo2, #articulo3{
+            border: solid 1px black;
+            margin: 10px;
+        }*/
+
+        #articulo1{
+            background-color: lightblue;
+            padding: 10px;
+            border-left: inset 30px black;
+             margin: 10px;
+             border-radius: 30px;
+        }
+
+        #articulo2{
+            background-color: aliceblue;
+            padding: 10px;
+            border-top: outset 10px rgb(117, 17, 17)k;
+             margin: 10px;
+        }
+
+        #articulo3{
+            background-color: cadetblue;
+            padding: 10px;
+            border-bottom: dashed 10px blue
+             /* 
+             Estilos de bordes 
+             border-style
+             dotted, dashed, solid
+             double, goove, ridge,
+             inset,  outset, none
+             hidden
+             */
         }
